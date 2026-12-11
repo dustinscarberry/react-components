@@ -5,7 +5,8 @@ WORKDIR /usr/share/nginx/html
 
 COPY --chown=nginx:nginx . /usr/share/nginx/html
 
-RUN yarn install --immutable && \
+RUN corepack enable && corepack prepare yarn@stable --activate && \
+  yarn install --immutable && \
   yarn build-storybook
 
 # stage 2
