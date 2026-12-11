@@ -31,6 +31,10 @@ const config = {
       builder: {},
     },
   },
+  typescript: {
+    // Force Storybook to use react-docgen instead of react-docgen-typescript or server-side docgen
+    reactDocgen: 'react-docgen',
+  },
   docs: {},
 };
 export default config;
