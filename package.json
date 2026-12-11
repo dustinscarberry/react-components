@@ -10,7 +10,7 @@
   "license": "MIT",
   "scripts": {
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "NODE_OPTIONS='--max-old-space-size=2048' storybook build",
+    "build-storybook": "NODE_OPTIONS=--max-old-space-size=2048 storybook build",
     "build": "rollup -c",
     "publishnpm": "npm login && npm publish --access public"
   },
