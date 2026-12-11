@@ -1,5 +1,5 @@
 # stage 1
-FROM node:24-trixie AS builder
+FROM node:26-trixie AS builder
 
 WORKDIR /usr/share/nginx/html
 
