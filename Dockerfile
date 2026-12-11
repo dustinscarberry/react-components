@@ -1,12 +1,11 @@
 # stage 1
-FROM node:26-trixie AS builder
+FROM node:24-trixie AS builder
 
 WORKDIR /usr/share/nginx/html
 
 COPY --chown=nginx:nginx . /usr/share/nginx/html
 
-RUN corepack enable && corepack prepare yarn@stable --activate && \
-  yarn install --immutable && \
+RUN yarn install --immutable && \
   yarn build-storybook
 
 # stage 2
