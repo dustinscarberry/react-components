@@ -5,7 +5,8 @@ WORKDIR /usr/share/nginx/html
 
 COPY --chown=nginx:nginx . /usr/share/nginx/html
 
-RUN yarn install --immutable && \
+RUN apk upgrade && apk add --no-cache yarn && \
+  yarn install --immutable && \
   yarn build-storybook
 
 # stage 2
